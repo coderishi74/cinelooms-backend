@@ -1,0 +1,22 @@
+{
+  "title": "Love in Mumbai",
+  "releaseYear": 2022,
+  "genre": "Mystery, Thriller",
+  "language": "Hindi",
+  "duration": "173 minutes",
+  "rating": "9.2/10",
+  "tagline": "Love, loss, and everything in between",
+  "description": "Love in Mumbai is a gripping tale that takes viewers on an unforgettable journey through the complexities of human emotion and resilience. Set against a backdrop of stunning visuals and powerful performances, this film explores themes of courage, sacrifice, and redemption. The narrative weaves together multiple storylines, each revealing deeper layers of the protagonist's struggle against overwhelming odds. With breathtaking cinematography and a soul-stirring musical score, the film captures the essence of what it means to fight for what you believe in. The director masterfully balances intense action sequences with moments of profound emotional depth, creating a viewing experience that resonates long after the credits roll. This is not just a movie; it's an experience that challenges perspectives and touches hearts.",
+  "director": "Vikramaditya Motwane",
+  "country": "India",
+  "cast": [
+    "Rajkummar Rao",
+    "Ayushmann Khurrana",
+    "Vicky Kaushal",
+    "Taapsee Pannu",
+    "Bhumi Pednekar"
+  ],
+  "posterPrompt": "Create a cinematic movie poster for \"Love in Mumbai\". The poster should feature dramatic lighting with a mystery, thriller theme. Include the main character in a heroic pose against a moody, atmospheric background. Use bold typography for the title at the bottom. Color palette: deep blues, oranges, and blacks. Style: modern OTT platform aesthetic, professional grade, high contrast, 2:3 aspect ratio, vertical orientation.",
+  "bannerPrompt": "Design a wide cinematic banner image for \"Love in Mumbai\" in 16:9 landscape format. Show an epic, atmospheric scene that captures the essence of mystery, thriller. Include dramatic sky, rich environmental details, and cinematic color grading. The composition should be suitable for a Netflix/OTT hero banner - visually striking, high production value, with space for text overlay on the left third. Photorealistic, cinematic lighting, ultra-wide shot.",
+  "keywords": "love in mumbai, watch online, stream, full movie, hindi, latest movie, 2022, mystery, thriller"
+}

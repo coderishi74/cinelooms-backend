@@ -10,6 +10,7 @@ This is the backend API for the CineLooms movie streaming template. It provides 
 - Site settings management (admin only)
 - Role-based access control (user, moderator, admin)
 - MongoDB database integration
+- **🎬 Professional Movie Database Generator** - Generate OTT/Netflix-style movie details
 
 ## Technology Stack
 
@@ -73,6 +74,42 @@ This is the backend API for the CineLooms movie streaming template. It provides 
    ```
 
 3. The API will be available at `http://localhost:5000`
+
+## 🎬 Movie Generator
+
+Generate professional OTT/Netflix-style movie details for your database.
+
+### Quick Start
+
+```bash
+# Generate a single movie
+node movieGenerator.js "Movie Name"
+
+# Generate multiple movies
+node batchMovieGenerator.js "Movie 1" "Movie 2" "Movie 3"
+
+# Using npm scripts
+npm run generate:movie "Movie Name"
+npm run generate:batch
+```
+
+### Documentation
+
+- **Quick Start:** [QUICK_START.md](QUICK_START.md)
+- **Complete Guide:** [MOVIE_GENERATOR_README.md](MOVIE_GENERATOR_README.md)
+- **Usage Examples:** [USAGE_EXAMPLES.md](USAGE_EXAMPLES.md)
+- **Summary:** [MOVIE_GENERATOR_SUMMARY.md](MOVIE_GENERATOR_SUMMARY.md)
+
+### Features
+
+✅ Complete movie details (title, year, genre, cast, director, etc.)  
+✅ Multi-language support (Hindi, English, Tamil, Telugu, Punjabi, etc.)  
+✅ AI image prompts for posters and banners  
+✅ SEO-optimized keywords  
+✅ Database-ready export formats  
+✅ Batch processing with statistics  
+
+See [MOVIE_GENERATOR_README.md](MOVIE_GENERATOR_README.md) for complete documentation.
 
 ## API Endpoints
 

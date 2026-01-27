@@ -6,7 +6,9 @@
   "scripts": {
     "start": "node server.js",
     "dev": "nodemon server.js",
-    "seed": "node seeder.js -i"
+    "seed": "node seeder.js -i",
+    "generate:movie": "node movieGenerator.js",
+    "generate:batch": "node batchMovieGenerator.js"
   },
   "keywords": [
     "movie",
